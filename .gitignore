@@ -1,0 +1,20 @@
+# Secrets — never commit
+.env
+*.env
+!.env.example
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Vector store / local data
+db/
+*.sqlite3
+chroma/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

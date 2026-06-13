@@ -1,0 +1,3 @@
+anthropic>=0.39
+python-dotenv>=1.0
+# Add langgraph>=0.2 or crewai if you extend to a graph / multi-agent design

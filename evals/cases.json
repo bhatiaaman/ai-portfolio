@@ -1,0 +1,82 @@
+[
+  {
+    "idea": "A dashboard so PMs can see which epics are at risk",
+    "must": "risk indicator per epic"
+  },
+  {
+    "idea": "Let users export reports to PDF",
+    "must": "export format options"
+  },
+  {
+    "idea": "Add Slack notifications for blocked tasks",
+    "must": "notification trigger rules"
+  },
+  {
+    "idea": "A bulk-edit mode for tasks",
+    "must": "which fields are bulk-editable"
+  },
+  {
+    "idea": "Dark mode for the web app",
+    "must": "theme toggle persistence"
+  },
+  {
+    "idea": "Schedule recurring reports",
+    "must": "schedule frequency options"
+  },
+  {
+    "idea": "Search across all projects",
+    "must": "search scope and filters"
+  },
+  {
+    "idea": "Google Calendar two-way sync",
+    "must": "conflict handling"
+  },
+  {
+    "idea": "Mobile push notifications",
+    "must": "opt-in and frequency"
+  },
+  {
+    "idea": "A burndown chart per sprint",
+    "must": "data source and refresh"
+  },
+  {
+    "idea": "Role-based access control",
+    "must": "role definitions"
+  },
+  {
+    "idea": "Inline comments on tasks",
+    "must": "notification on mention"
+  },
+  {
+    "idea": "CSV import for tasks",
+    "must": "column mapping and validation"
+  },
+  {
+    "idea": "A weekly digest email",
+    "must": "content and send time"
+  },
+  {
+    "idea": "Tag and filter by team",
+    "must": "tag management"
+  },
+  {
+    "idea": "Audit log of changes",
+    "must": "what events are logged"
+  },
+  {
+    "idea": "Custom dashboard widgets",
+    "must": "widget configuration"
+  },
+  {
+    "idea": "Time tracking per task",
+    "must": "manual vs automatic"
+  },
+  {
+    "idea": "A public roadmap page",
+    "must": "what is shown publicly"
+  },
+  {
+    "idea": "Two-factor authentication",
+    "must": "supported 2FA methods"
+  }
+]

@@ -1,0 +1,14 @@
+Q2 Sprint Retrospective — Project Atlas
+
+What went well:
+- Login flow shipped on time.
+- Team velocity stable at ~32 points.
+
+Recurring blockers:
+- Payments integration blocked twice on vendor API credentials.
+- Audit logging blocked on unclear compliance requirements.
+- QA environment instability caused two missed demos.
+
+Actions:
+- Escalate vendor credential process to procurement.
+- Book compliance review before next quarter.

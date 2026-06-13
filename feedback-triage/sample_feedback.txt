@@ -1,0 +1,12 @@
+App crashes when I upload a CSV larger than 10MB
+Would love a dark mode option
+The dashboard takes 8 seconds to load every morning
+Can you integrate with Slack so I get alerts there
+The export button is hard to find, hidden in a submenu
+Login fails intermittently on mobile Safari
+Please add the ability to bulk-edit tasks
+Reports are great but I wish I could schedule them
+Something feels off with the new layout, not sure what
+Sync with Google Calendar would save me hours
+The search is slow when I have many projects
+Charts don't render correctly on a 4K monitor

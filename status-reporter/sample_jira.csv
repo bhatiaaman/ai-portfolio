@@ -1,0 +1,6 @@
+key,summary,status,assignee,due_date
+PROJ-1,Login flow,Done,Asha,2026-06-10
+PROJ-2,Payments integration,In Progress,Ravi,2026-06-18
+PROJ-3,Onboarding emails,To Do,Mei,2026-06-25
+PROJ-4,Dashboard at-risk view,In Progress,Sam,2026-06-20
+PROJ-5,Audit logging,Blocked,Ravi,2026-06-15
